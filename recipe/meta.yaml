@@ -3,7 +3,7 @@
 
 package:
   name: r-ips
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 75715492c023738af59ea268fa5af525dd0544080556d785f806697b50ad3132
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
